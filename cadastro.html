@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Cadastro</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h2>Cadastro</h2>
+
+    <!-- FORM -->
+    <form id="formCadastro">
+
+      <!-- Nome -->
+      <div class="campo">
+
+        <label for="nome">
+          Nome
+        </label>
+
+        <input 
+          type="text"
+          id="nome"
+          name="nome"
+          placeholder="Digite seu nome"
+          required
+        >
+
+      </div>
+
+      <!-- Email -->
+      <div class="campo">
+
+        <label for="email">
+          Email
+        </label>
+
+        <input 
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Digite seu email"
+          required
+        >
+
+      </div>
+
+      <!-- Celular -->
+      <div class="campo">
+
+        <label for="celular">
+          Celular
+        </label>
+
+        <input 
+          type="tel"
+          id="celular"
+          name="celular"
+          placeholder="(11) 99999-9999"
+          required
+        >
+
+      </div>
+
+      <!-- Senha -->
+      <div class="campo">
+
+        <label for="senhaCadastro">
+          Senha
+        </label>
+
+        <input 
+          type="password"
+          id="senhaCadastro"
+          name="senhaCadastro"
+          placeholder="Digite sua senha"
+          required
+        >
+
+      </div>
+
+      <!-- Confirmar senha -->
+      <div class="campo">
+
+        <label for="confirmarSenha">
+          Confirmar Senha
+        </label>
+
+        <input 
+          type="password"
+          id="confirmarSenha"
+          name="confirmarSenha"
+          placeholder="Confirme sua senha"
+          required
+        >
+
+      </div>
+
+      <!-- Botão -->
+      <button type="submit">
+        Cadastrar
+      </button>
+
+      <!-- Links -->
+      <div class="links">
+
+        <a href="login.html">
+          Voltar ao Login
+        </a>
+
+      </div>
+
+      <!-- Mensagem -->
+      <p id="mensagemCadastro"></p>
+
+    </form>
+
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,136 @@
+/* Remove espaços padrão */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body{
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #141e30, #243b55);
+
+    font-family: Arial, sans-serif;
+}
+
+/* Caixa principal */
+.container{
+    background: white;
+
+    width: 90%;
+    max-width: 350px;
+
+    padding: 40px;
+
+    border-radius: 15px;
+
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.3);
+}
+
+/* Título */
+.container h2{
+    text-align: center;
+
+    margin-bottom: 30px;
+
+    color: #243b55;
+}
+
+/* Espaçamento */
+.campo{
+    margin-bottom: 20px;
+}
+
+/* Labels */
+.campo label{
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: bold;
+}
+
+/* Inputs */
+.campo input{
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 8px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+/* Focus */
+.campo input:focus{
+    border-color: #243b55;
+
+    box-shadow: 0px 0px 5px rgba(36,59,85,0.5);
+}
+
+/* Botão */
+button{
+    width: 100%;
+
+    padding: 12px;
+
+    border: none;
+
+    background: #243b55;
+
+    color: white;
+
+    font-size: 16px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* Hover botão */
+button:hover{
+    background: #141e30;
+}
+
+/* Links */
+.links{
+    margin-top: 20px;
+
+    display: flex;
+
+    justify-content: space-between;
+}
+
+/* Links */
+.links a{
+    text-decoration: none;
+
+    color: #243b55;
+
+    font-size: 14px;
+}
+
+/* Hover links */
+.links a:hover{
+    text-decoration: underline;
+}
+
+/* Mensagem */
+#mensagem{
+    margin-top: 15px;
+
+    text-align: center;
+
+    font-weight: bold;
+}
